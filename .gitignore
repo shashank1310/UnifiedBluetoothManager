@@ -1,0 +1,85 @@
+# =========================
+# Android Studio / IntelliJ
+# =========================
+.idea/
+*.iml
+*.iws
+*.ipr
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# =========================
+# Gradle
+# =========================
+.gradle/
+build/
+*/build/
+
+# =========================
+# Local config
+# =========================
+local.properties
+
+# =========================
+# OS generated files
+# =========================
+.DS_Store
+.DS_Store?
+Thumbs.db
+
+# =========================
+# Android generated
+# =========================
+*.apk
+*.aab
+*.dex
+*.class
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# NDK / CMake
+# =========================
+.externalNativeBuild/
+.cxx/
+
+# =========================
+# Kotlin
+# =========================
+*.kotlin_module
+
+# =========================
+# Firebase / Crashlytics
+# =========================
+google-services.json
+fabric.properties
+
+# =========================
+# Signing files (IMPORTANT)
+# =========================
+*.jks
+*.keystore
+key.properties
+
+# =========================
+# Profiling
+# =========================
+*.hprof
+
+# =========================
+# Temporary files
+# =========================
+tmp/
+out/
+
+# =========================
+# Emulator
+# =========================
+captures/
